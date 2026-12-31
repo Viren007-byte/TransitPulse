@@ -1,0 +1,5 @@
+trip_id,service_date,route,vehicle,passengers,delay_minutes,distance_km,fare_inr
+TP-TEST-01,2026-12-01,Harbour Loop,BUS-001,54,12,18.49,2268
+TP-TEST-01,2026-12-01,Harbour Loop,BUS-001,54,12,18.49,2268
+TP-TEST-02,2026-12-01,Harbour Loop,BUS-003,-1,4,19.18,2394
+TP-TEST-03,2026-12-01,,BUS-004,16,0,26.06,928

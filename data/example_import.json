@@ -1,0 +1,22 @@
+[
+  {
+    "trip_id": "TP-EXAMPLE-01",
+    "service_date": "2026-12-01",
+    "route": "Harbour Loop",
+    "vehicle": "BUS-001",
+    "passengers": 54,
+    "delay_minutes": 12,
+    "distance_km": 18.49,
+    "fare_inr": 2268
+  },
+  {
+    "trip_id": "TP-EXAMPLE-02",
+    "service_date": "2026-12-01",
+    "route": "Harbour Loop",
+    "vehicle": "BUS-002",
+    "passengers": 22,
+    "delay_minutes": 10,
+    "distance_km": 19.47,
+    "fare_inr": 924
+  }
+]
